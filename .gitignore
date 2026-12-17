@@ -1,0 +1,5 @@
+/train
+/generate
+/gradient_check
+/*.bin
+*.o
